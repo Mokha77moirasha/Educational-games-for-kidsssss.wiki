@@ -1,0 +1,5 @@
+Your kids will love learning with our [educational games for kids](https://www.ecdhub.com/) & interesting learning videos. Have fun and watch their skills grow. Your kids will learn alphabet, numbers, colors, shapes, days of the week, months of the year, planets of our solar system, space and much more.
+
+Over 100+ best handpicked teachers along with 70+ cartoon animation artist making everyday innovative early childhood content week-wise, age wise and 20+ subject wise. Yes, we are not limited to STEM but one step ahead with rich content for kids age up to 8 years and now additionally for parents and teachers all inclusive. Platform includes everything from learning videos, lessons, quizzes, mini games along with certification and badges.
+
+Contact us today! For More Information Visit Our Website: https://www.ecdhub.com/
